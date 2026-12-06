@@ -1,0 +1,13 @@
+# Pickstruck
+
+Gift guides ranked by usefulness. Top pick, runner-up, budget pick in every list. Every pick lists a downside. Prices shown as ranges.
+
+## Guides
+- Top Holiday Gifts: /guides/top-holiday-gifts/ — The 10 gifts most likely to land this year, ranked by wow factor, usefulness, and how fast they ship.
+- Best Gifts Under $50: /guides/gifts-under-50/ — Ten useful, giftable picks that feel like more than they cost. No filler, no gag gifts.
+- Best Gifts for Him: /guides/gifts-for-him/ — For dads, husbands, brothers, and the guy who says he needs nothing. Useful beats novelty.
+- Best Gifts for Her: /guides/gifts-for-her/ — Thoughtful, useful, and zero guesswork on sizes. Ranked by how often she will actually use it.
+
+## Method
+- How We Pick: /how-we-pick/
+- Disclosure: /disclosure/
