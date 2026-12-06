@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stackphantom.github.io/pickstruck-poc/sitemap.xml
