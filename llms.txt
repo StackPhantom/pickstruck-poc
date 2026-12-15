@@ -7,6 +7,8 @@ Gift guides ranked by usefulness. Top pick, runner-up, budget pick in every list
 - Best Gifts Under $50: /guides/gifts-under-50/ — Ten useful, giftable picks that feel like more than they cost. No filler, no gag gifts.
 - Best Gifts for Him: /guides/gifts-for-him/ — For dads, husbands, brothers, and the guy who says he needs nothing. Useful beats novelty.
 - Best Gifts for Her: /guides/gifts-for-her/ — Thoughtful, useful, and zero guesswork on sizes. Ranked by how often she will actually use it.
+- Best Gifts for Moms: /guides/gifts-for-moms/ — She says she does not need anything. She is lying a little. Ten gifts moms actually use, ranked by how often they will mention it.
+- Best Gifts for Dads Who Have Everything: /guides/gifts-for-dads-who-have-everything/ — He buys what he wants and says he needs nothing. Ten upgrades and consumables that still land, ranked.
 
 ## Method
 - How We Pick: /how-we-pick/
